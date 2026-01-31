@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>PayPal – Sicherheitsprüfung (DEMO)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      text-align: center;
+      padding-top: 80px;
+    }
+    .box {
+      background: white;
+      width: 350px;
+      margin: auto;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    input {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+    }
+    button {
+      background: #0070ba;
+      color: white;
+      border: none;
+      padding: 12px;
+      width: 95%;
+      cursor: pointer;
+    }
+    .warning {
+      font-size: 60px;
+      color: red;
+      margin-top: 40px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h2>PayPal</h2>
+  <p><b>Sicherheitsüberprüfung</b></p>
+
+  <form onsubmit="showWarning(); return false;">
+    <input type="text" placeholder="E-Mail-Adresse" required>
+    <input type="password" placeholder="Passwort" required>
+    <button>Anmelden</button>
+  </form>
+
+  <p style="font-size:12px;color:gray;">
+    ⚠️ DEMO / TRAINING – Keine echte PayPal-Seite
+  </p>
+</div>
+
+<div class="warning" id="warn">
+  ⚠️ DEMO ⚠️<br>
+  PHISHING-SIMULATION<br>
+  KEINE ECHTE PAYPAL-SEITE
+</div>
+
+
+
+<script>
+function showWarning() {
+  document.querySelector(".box").style.display = "none";
+  document.getElementById("warn").style.display = "block";
+}
+</script>
+
+</body>
+</html>
